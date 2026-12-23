@@ -29,20 +29,18 @@
 
 ```text
 $ whoami
-  Ali Bin Salman | Senior-year CS undergraduate @ FAST-NUCES
+  Ali Bin Salman | Trying to build something useful
 
 $ currently
   Application Engineer @ SavvPro
   Backend services, APIs, SaaS and microservice workflows
 
 $ focus
-  Software Engineering · Agentic AI · Deep Learning · Cloud/DevOps
+  Software Engineering · Agentic AI · Building Stuff · Cloud/DevOps
 
-$ mission
-  Build reliable applications from idea to deployment.
 ```
 
-I'm a computer science undergraduate working across **backend development** and **AI/ML**, with experience building APIs, SaaS systems, and intelligent applications. I enjoy solving engineering problems from system design through implementation and deployment.
+I'm a computer science graduate who's into developing solutions for different problems. I have experience building APIs, SaaS systems, and intelligent applications.
 
 ## 🧭 Fields of Interest
 
